@@ -1,0 +1,92 @@
+[
+    {
+        "id": "#1001",
+        "title": "Unable to Reset Password",
+        "description": "Customer reports that password reset emails are not being received despite multiple attempts.",
+        "customer": "John Stevenson",
+        "priority": "HIGH PRIORITY",
+        "status": "Open",
+        "createdAt": "1/15/2024"
+    },
+    {
+        "id": "#1002",
+        "title": "Card Payment Declined",
+        "description": "Visa payment fails during checkout, even though the account has sufficient funds.",
+        "customer": "Sarah Jennings",
+        "priority": "HIGH PRIORITY",
+        "status": "Open",
+        "createdAt": "1/16/2024"
+    },
+    {
+        "id": "#1003",
+        "title": "Invoice Download Error",
+        "description": "Customer unable to download their monthly invoice from the billing portal. The link is unresponsive.",
+        "customer": "Michael Reynolds",
+        "priority": "MEDIUM PRIORITY",
+        "status": "In-Progress",
+        "createdAt": "1/17/2024"
+    },
+    {
+        "id": "#1004",
+        "title": "Billing Address Not Updating",
+        "description": "Customer changed their billing address, but the dashboard still displays the previous one.",
+        "customer": "Emily Parker",
+        "priority": "LOW PRIORITY",
+        "status": "Open",
+        "createdAt": "1/18/2024"
+    },
+    {
+        "id": "#1005",
+        "title": "App Freezes on Startup",
+        "description": "User reports that the mobile app crashes immediately when launched on Android 13 devices.",
+        "customer": "David Collins",
+        "priority": "HIGH PRIORITY",
+        "status": "Open",
+        "createdAt": "1/19/2024"
+    },
+    {
+        "id": "#1006",
+        "title": "Refund Delay Issue",
+        "description": "Customer has not received the refund that was approved more than two weeks ago.",
+        "customer": "Sophia Mitchell",
+        "priority": "MEDIUM PRIORITY",
+        "status": "In-Progress",
+        "createdAt": "1/20/2024"
+    },
+    {
+        "id": "#1007",
+        "title": "Two-Factor Code Missing",
+        "description": "Customer is not receiving the 2FA verification code on their registered mobile number.",
+        "customer": "James Robertson",
+        "priority": "HIGH PRIORITY",
+        "status": "Open",
+        "createdAt": "1/21/2024"
+    },
+    {
+        "id": "#1008",
+        "title": "Profile Picture Upload Error",
+        "description": "User receives an 'Upload Failed' message whenever trying to set a new profile picture.",
+        "customer": "Olivia Warren",
+        "priority": "LOW PRIORITY",
+        "status": "Open",
+        "createdAt": "1/22/2024"
+    },
+    {
+        "id": "#1009",
+        "title": "Auto-Renewal Setting Disabled",
+        "description": "Customer wants to enable subscription auto-renewal but the option remains greyed out.",
+        "customer": "Liam Carter",
+        "priority": "MEDIUM PRIORITY",
+        "status": "In-Progress",
+        "createdAt": "1/17/2024"
+    },
+    {
+        "id": "#1010",
+        "title": "Order Confirmation Not Received",
+        "description": "Customer completed payment successfully but did not get a confirmation email afterward.",
+        "customer": "Isabella Lopez",
+        "priority": "MEDIUM PRIORITY",
+        "status": "Open",
+        "createdAt": "1/24/2024"
+    }
+]
